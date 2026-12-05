@@ -1,0 +1,1 @@
+<section class="a">{{status}}{{if 	awaiting}}-p>{{amount}} {{fiat}}>{{qr small}}-nasAs{{end}}tus{{if awaiting}}{{end}}</section>
