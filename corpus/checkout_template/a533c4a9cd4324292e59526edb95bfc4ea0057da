@@ -1,0 +1,1 @@
+<section >{{if !awaiting}}<p>t}}</p>{{qr small}}{{address short}}{{end}}</section>
