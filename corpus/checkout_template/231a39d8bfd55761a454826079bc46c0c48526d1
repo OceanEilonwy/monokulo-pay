@@ -1,0 +1,1 @@
+<section class="a">{{if awaiting}}n<p>} {{fiat}}</p>{{qr}}r{{end}}</section>
